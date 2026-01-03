@@ -1,0 +1,1189 @@
+:root {
+  --bg-color: #f5f5f5;
+  --text-color: #222;
+  --nav-bg: #ffffff;
+  --card-bg: #ffffff;
+  --border-color: #ddd;
+}
+
+body.dark {
+  --bg-color: #121212;
+  --text-color: #f1f1f1;
+  --nav-bg: #1e1e1e;
+  --card-bg: #1f1f1f;
+  --border-color: #333;
+}
+
+/* ====== إعدادات عامة ====== */
+body {
+    font-family: 'Ruqah', serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f0e6; /* بيج فاتح */
+    color: #003366; /* أزرق */
+}
+
+/* ====== القائمة الجانبية ====== */
+.sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    right: 0;
+    background-color: #cce0ff; /* أزرق فاتح */
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+    z-index: 1000;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+.sidebar .closebtn {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 36px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+/* ====== الشريط العلوي ====== */
+.topbar {
+    background-color: #003366;
+    color: white;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+}
+
+.topbar h1 {
+    font-size: 20px;
+    margin: 0 auto;
+}
+
+.menu-btn {
+    font-size: 24px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* ====== الحاوية الرئيسية ====== */
+.container {
+    max-width: 700px;
+    margin: 50px auto;
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* ====== العناوين ====== */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ====== النماذج ====== */
+form label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* ====== الأزرار ====== */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0055aa;
+}
+
+/* ====== المواد المختارة ====== */
+.subjects label,
+.selected-subjects li {
+    display: block;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #cce0ff;
+    font-weight: bold;
+}
+
+/* ====== الجداول ====== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: center;
+}
+
+table th,
+table td {
+    border: 1px solid #003366;
+    padding: 8px;
+}
+
+table th {
+    background-color: #003366;
+    color: white;
+}
+
+table tr:nth-child(even) {
+    background-color: #cce0ff;
+}
+
+/* ====== الفوتر ====== */
+.footer-date {
+    text-align: center;
+    margin-top: 20px;
+    color: #555;
+}
+
+/* ====== استجابة الشاشات الصغيرة ====== */
+@media screen and (max-width: 600px) {
+    .container {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .topbar h1 {
+        font-size: 16px;
+    }
+}
+
+.main-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #f5f5f5;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.logo {
+    width: 70px;
+    height: auto;
+}
+
+/* حتى لا يختفي المحتوى تحت الهيدر */
+body {
+    padding-top: 80px;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #003366;
+  padding: 10px 20px;
+  direction: rtl;
+}
+
+.nav-right a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: bold;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 40px;
+}
+
+.site-title {
+  color: white;
+  font-weight: bold;
+}
+
+.theme-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: white;
+}
+body.dark {
+  background-color: #121212;
+  color: white;
+}
+
+body.dark .navbar {
+  background-color: #1f1f1f;
+}
+/* الوضع الافتراضي (فاتح) */
+body {
+  background-color: #f5f0e6;
+  color: #000;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* الوضع الغامق */
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* زر التبديل */
+.theme-btn {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: white;
+}
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #003366;
+  padding: 10px 20px;
+}
+
+.nav-right a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 40px;
+  height: auto;
+}
+
+.site-title {
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.theme-btn {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: white;
+}
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+/* =======================
+   Dark Mode Fix (Forms)
+======================= */
+
+body.dark {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+/* النصوص */
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark p,
+body.dark label,
+body.dark span,
+body.dark a {
+    color: #f1f1f1;
+}
+
+/* صندوق الفورم */
+body.dark .container,
+body.dark .card,
+body.dark .login-box {
+    background-color: #1e1e1e;
+}
+
+/* حقول الإدخال */
+body.dark input,
+body.dark select,
+body.dark textarea {
+    background-color: #2b2b2b;
+    color: #ffffff;
+    border: 1px solid #555;
+}
+
+/* placeholder */
+body.dark input::placeholder {
+    color: #bbbbbb;
+}
+
+/* زر الدخول */
+body.dark button {
+    background-color: #0a3a66;
+    color: #ffffff;
+}
+
+body.dark button:hover {
+    background-color: #0d4b88;
+}
+
+/* Navbar */
+body.dark .navbar {
+    background-color: #0a2f55;
+}
+
+body.dark .navbar a {
+    color: #ffffff;
+}
+
+/* Footer (لو موجود) */
+body.dark footer {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+/* FORCE DARK MODE */
+body.dark * {
+  color: #f1f1f1 !important;
+}
+
+body.dark input,
+body.dark textarea {
+  background: #2b2b2b !important;
+  color: #ffffff !important;
+  border: 1px solid #555;
+}
+/* ===== الوضع الفاتح (افتراضي) ===== */
+body {
+  background-color: #f5f0e6;
+  color: #0b2c4d;
+}
+
+/* ===== الوضع الداكن ===== */
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* روابط */
+body.dark-mode a {
+  color: #ffffff;
+}
+
+/* Navbar */
+body.dark-mode .navbar {
+  background-color: #0b2c4d;
+}
+
+/* أزرار */
+body.dark-mode button {
+  background-color: #1e88e5;
+  color: #ffffff;
+}
+
+/* كروت / مربعات */
+body.dark-mode .card,
+body.dark-mode .box,
+body.dark-mode .container {
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+
+/* Inputs */
+body.dark-mode input {
+  background-color: #2c2c2c;
+  color: #ffffff;
+  border: 1px solid #555;
+}
+:root {
+  --bg: #f5f5f5;
+  --text: #222;
+  --nav: #003366;
+  --nav-text: #fff;
+}
+
+body.dark {
+  --bg: #121212;
+  --text: #f5f5f5;
+  --nav: #1e1e1e;
+  --nav-text: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--nav);
+  padding: 10px 20px;
+}
+
+.navbar a,
+.site-title {
+  color: var(--nav-text);
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+.logo {
+  height: 40px;
+  margin-right: 10px;
+}
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: #003366;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.logo {
+  height: 40px;
+  margin-left: 10px;
+}
+
+.theme-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+/* ===== Dark Mode ===== */
+body.dark {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+body.dark .navbar {
+  background-color: #1e1e1e;
+}
+
+body.dark a {
+  color: #f1f1f1;
+}
+
+body.dark .container {
+  background-color: #1f1f1f;
+  color: #f1f1f1;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--card-bg);
+  color: var(--text-color);
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+  position: relative;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.card small {
+  color: gray;
+}
+
+.card .menu {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  cursor: pointer;
+}
+
+.menu-content {
+  display: none;
+  position: absolute;
+  background: white;
+  border-radius: 8px;
+  padding: 5px;
+}
+
+.menu-content button {
+  display: block;
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 5px;
+}
+.success-msg {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: bold;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: var(--bg-card);
+  padding: 15px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.card.unread {
+  border-right: 5px solid orange;
+}
+
+.card h3 {
+  margin: 5px 0;
+}
+
+.card small {
+  color: gray;
+}
+
+.menu {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  cursor: pointer;
+}
+
+.menu-list {
+  display: none;
+  position: absolute;
+  background: #fff;
+  border: 1px solid #ccc;
+  left: 0;
+}
+
+.menu:hover .menu-list {
+  display: block;
+}
+
+.menu-list div {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+.card-footer {
+  margin-top: 10px;
+  font-size: 14px;
+  color: gray;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.card.read {
+  opacity: 0.6;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu {
+  cursor: pointer;
+  position: relative;
+}
+
+.menu-content {
+  display: none;
+  position: absolute;
+  left: 0;
+  background: #eee;
+  border-radius: 5px;
+}
+
+.menu:hover .menu-content {
+  display: block;
+}
+
+.menu-content button {
+  display: block;
+  width: 100%;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+body.dark {
+  background: #121212;
+  color: #f1f1f1;
+}
+
+body.dark .navbar,
+body.dark .footer {
+  background: #1f1f1f;
+}
+
+body.dark a {
+  color: #ffffff;
+}
+
+body.dark input,
+body.dark textarea {
+  background: #222;
+  color: white;
+  border: 1px solid #444;
+}
+.student-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.student-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid #333;
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #eee;
+}
+.container {
+  padding: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card-footer {
+  margin-top: 10px;
+  font-size: 14px;
+  color: gray;
+}
+
+.card-menu {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  cursor: pointer;
+}
+
+.card-menu .menu {
+  display: none;
+  position: absolute;
+  background: #f5f5f5;
+  border-radius: 6px;
+  padding: 5px;
+}
+
+.card-menu:hover .menu {
+  display: block;
+}
+
+.card-menu button {
+  display: block;
+  background: none;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+  width: 100%;
+  text-align: right;
+}
+/* الوضع الداكن */
+body.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* navbar */
+body.dark .navbar {
+  background-color: #1e1e1e;
+}
+
+/* الروابط */
+body.dark a {
+  color: #ffffff;
+}
+
+/* الفورم */
+body.dark input,
+body.dark select,
+body.dark textarea {
+  background-color: #2a2a2a;
+  color: white;
+  border: 1px solid #555;
+}
+
+/* الجداول */
+body.dark table {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+body.dark th {
+  background-color: #333;
+}
+
+body.dark td {
+  background-color: #1e1e1e;
+}
+
+/* الكروت */
+body.dark .card {
+  background-color: #1e1e1e;
+}
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: #1976d2;
+}
+
+.navbar a {
+  color: white;
+  margin: 0 8px;
+  text-decoration: none;
+}
+
+.logo {
+  width: 40px;
+  margin-right: 10px;
+}
+
+.site-title {
+  color: white;
+  font-weight: bold;
+}
+
+.theme-btn {
+  cursor: pointer;
+  padding: 5px 10px;
+}
+.footer {
+  background-color: #1e1e1e;
+  color: #f1f1f1;
+  text-align: center;
+  padding: 12px 10px;
+  margin-top: 20px; /* بدل 40 */
+  font-size: 14px;
+}
+
+.footer-line {
+  width: 70%;
+  margin: 10px auto;
+  border: none;
+  border-top: 1px solid #777;
+}
+.container {
+  padding: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th,
+table td {
+  border: 1px solid #555;
+  padding: 10px;
+  text-align: center;
+}
+
+.actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.actions button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.actions .danger {
+  background: #c0392b;
+  color: #fff;
+}
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.activity-card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 15px;
+  position: relative;
+}
+
+.activity-card.read {
+  opacity: 0.6;
+}
+
+.activity-date {
+  font-size: 14px;
+  color: gray;
+}
+
+.activity-title {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.card-menu {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  cursor: pointer;
+}
+
+.card-menu-content {
+  display: none;
+  position: absolute;
+  background: white;
+  border: 1px solid #ccc;
+  left: 0;
+  top: 20px;
+  z-index: 10;
+}
+
+.card-menu-content button {
+  display: block;
+  width: 100%;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+}
+.departments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.department-card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 15px;
+  position: relative;
+}
+
+.department-footer {
+  font-size: 14px;
+  color: gray;
+  margin-top: 10px;
+}
+
+.card-menu {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  cursor: pointer;
+}
+@media print {
+  button {
+    display: none;
+  }
+}
+form {
+  direction: rtl;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-left: 40px;
+}
+
+.password-wrapper .toggle-password {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+/* الوضع الفاتح (افتراضي) */
+body {
+  background: #f5f5f5;
+  color: #222;
+}
+
+/* الوضع الداكن */
+body.dark {
+  background: #121212;
+  color: #f1f1f1;
+}
+
+/* روابط */
+body.dark a {
+  color: #90caf9;
+}
+
+/* navbar */
+body.dark .navbar {
+  background: #1e1e1e;
+}
+
+/* الجداول */
+body.dark table {
+  background: #1e1e1e;
+  color: #fff;
+}
+
+body.dark th,
+body.dark td {
+  border-color: #444;
+}
+
+/* الكروت */
+body.dark .card,
+body.dark .container {
+  background: #1e1e1e;
+}
+
+/* الأزرار */
+body.dark button {
+  background: #333;
+  color: #fff;
+}
+/* ===== الوضع الفاتح (افتراضي) ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar a {
+  color: #222;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: 500;
+}
+
+/* زر الوضع */
+.theme-btn {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  padding: 10px;
+  text-align: center;
+  border-top: 1px solid #ddd;
+  background: #fff;
+  color: #222;
+}
+
+/* ===== الوضع الداكن ===== */
+body.dark {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+body.dark .navbar {
+  background: #1e1e1e;
+  border-bottom-color: #333;
+}
+
+body.dark .navbar a {
+  color: #f1f1f1;
+}
+
+body.dark footer {
+  background: #1e1e1e;
+  border-top-color: #333;
+  color: #f1f1f1;
+}
+body {
+  background: #f5f5f5;
+  color: #000;
+}
+
+body.dark {
+  background: #121212;
+  color: #fff;
+}
+.subjects-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  text-align: center;
+}
+
+.subjects-table th {
+  background-color: #0b3c6d;
+  color: white;
+  padding: 12px;
+}
+
+.subjects-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.subjects-table tr:hover {
+  background-color: rgba(0,0,0,0.05);
+}
+
+/* دعم الوضع الداكن */
+body.dark .subjects-table th {
+  background-color: #062a4f;
+}
+
+body.dark .subjects-table td {
+  color: white;
+}
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.activity-card {
+  background: var(--card-bg, #fff);
+  padding: 15px;
+  border-radius: 12px;
+  position: relative;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu {
+  display: none;
+  position: absolute;
+  left: 10px;
+  top: 35px;
+  background: #fff;
+  list-style: none;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,.2);
+}
+
+.menu li {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.menu li:hover {
+  background: #eee;
+}
+
+body.dark .menu {
+  background: #222;
+  color: #fff;
+}

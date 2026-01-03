@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تأكيد التسجيل</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-left">
+    <img src="assets/logo.png" class="logo" alt="logo">
+    <span class="site-title">نظام تسجيل المواد</span>
+  </div>
+<nav class="navbar">
+  <div class="nav-right">
+    <a href="index.html">الرئيسية</a>
+    <a href="activities.html">الأنشطة</a>
+    <a href="departments.html">الأقسام</a>
+    <a href="about.html">نبذة عنا</a>
+    <a href="contact.html">اتصل بنا</a>
+    <a href="login.html">تسجيل الدخول</a>
+  </div>
+
+  <div class="nav-left">
+   <button id="themeToggle" class="theme-btn">🌙</button>
+    <span class="site-title">نظام تسجيل المواد</span>
+    <img src="assets/logo.png" class="logo" alt="Logo">
+  </div>
+</nav>
+
+  
+<div class="container">
+    <h2>تم تسجيل المواد بنجاح</h2>
+
+    <p><strong>رقم الطالب:</strong>
+        <span id="studentId"></span>
+    </p>
+
+    <p><strong>تاريخ التسجيل:</strong>
+        <span id="date"></span>
+    </p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>المادة</th>
+                <th>المجموعة</th>
+            </tr>
+        </thead>
+        <tbody id="result"></tbody>
+    </table>
+
+    <a href="index.html"><button>عودة للرئيسية</button></a>
+</div>
+
+<script>
+const subjects = JSON.parse(localStorage.getItem("selectedSubjects"));
+const groups = JSON.parse(localStorage.getItem("subjectsGroups"));
+const studentId = localStorage.getItem("studentId") || "غير متوفر";
+
+document.getElementById("studentId").textContent = studentId;
+document.getElementById("date").textContent =
+    new Date().toLocaleDateString("ar-EG");
+
+const tbody = document.getElementById("result");
+
+subjects.forEach(sub => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `
+        <td>${sub}</td>
+        <td>${groups[sub]}</td>
+    `;
+    tbody.appendChild(tr);
+});
+</script>
+<header class="main-header">
+    <img src="assets/logo.png" alt="College Logo" class="logo">
+</header>
+<footer class="footer">
+  <div class="footer-content">
+    <span class="college-name">كلية تقنية المعلومات</span>
+    <span class="footer-separator">|</span>
+    <span id="dateTime"></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+

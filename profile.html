@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>الملف الشخصي</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-right">
+    <a href="index.html">الرئيسية</a>
+    <a href="subjects.html">المواد</a>
+    <a href="profile.html">الملف الشخصي</a>
+    <a href="login.html">تسجيل الخروج</a>
+  </div>
+
+  <div class="nav-left">
+    <button id="themeToggle" class="theme-btn">🌙</button>
+    <span class="site-title">كلية تقنية المعلومات</span>
+    <img src="assets/logo.png" class="logo">
+  </div>
+</nav>
+
+<!-- CONTENT -->
+ <h2>ملف الطالب</h2>
+
+<img id="studentImage" width="120">
+<p id="studentName"></p>
+<p id="studentId"></p>
+<p id="studentDept"></p>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>المادة</th>
+      <th>الساعات</th>
+      <th>حذف</th>
+    </tr>
+  </thead>
+  <tbody id="subjectsTable"></tbody>
+</table>
+
+<button onclick="window.print()">🖨️ طباعة / تنزيل</button>
+
+<footer id="footer"></footer>
+<script src="js/profile.js"></script>
+<script src="js/subjects.js"></script>
+<script src="js/main.js"></script>
+<script src="assets/js/profile.js"></script>
+</body>
+</html>

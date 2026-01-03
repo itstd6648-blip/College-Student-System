@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل طالب</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html">الرئيسية</a>
+  <button id="themeToggle" class="theme-btn">🌙</button>
+
+</nav>
+
+<main class="container">
+  <h1>تسجيل طالب جديد</h1>
+
+  <form id="studentForm">
+    <input type="text" id="id" placeholder="رقم الطالب" required>
+    <input type="text" id="name" placeholder="اسم الطالب" required>
+    <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+    <input type="password" id="password" placeholder="كلمة المرور" required>
+    <input type="text" id="department" placeholder="القسم" required>
+    <button type="submit">تسجيل</button>
+  </form>
+</main>
+<footer class="footer">
+  <div class="footer-content">
+    <span class="college-name">كلية تقنية المعلومات</span>
+    <span class="footer-separator">|</span>
+    <span id="dateTime"></span>
+  </div>
+</footer>
+<script src="js/students.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

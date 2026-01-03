@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>المقررات الدراسية</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-right">
+    <a href="index.html">الرئيسية</a>
+    <a href="departments.html">الأقسام</a>
+  </div>
+
+  <div class="nav-left">
+   <button id="themeToggle" class="theme-btn">🌙</button>
+    <span class="site-title">المقررات الدراسية</span>
+    <img src="assets/logo.png" class="logo">
+  </div>
+</nav>
+
+<div class="container">
+  <h2>إدارة المقررات</h2>
+
+  <form id="courseForm">
+    <input type="text" id="courseId" placeholder="معرف المقرر" required>
+    <input type="text" id="courseName" placeholder="اسم المقرر" required>
+    <input type="number" id="courseHours" placeholder="عدد الساعات" required>
+
+    <select id="courseStatus" required>
+      <option value="">اختر الحالة</option>
+      <option value="نشط">نشط</option>
+      <option value="غير نشط">غير نشط</option>
+    </select>
+
+    <button type="submit">حفظ</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>المعرف</th>
+        <th>اسم المقرر</th>
+        <th>الساعات</th>
+        <th>الحالة</th>
+        <th>إجراء</th>
+      </tr>
+    </thead>
+    <tbody id="coursesTable"></tbody>
+  </table>
+</div>
+<footer class="footer">
+  <div class="footer-content">
+    <span class="college-name">كلية تقنية المعلومات</span>
+    <span class="footer-separator">|</span>
+    <span id="dateTime"></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/courses.js"></script>
+</body>
+</html>

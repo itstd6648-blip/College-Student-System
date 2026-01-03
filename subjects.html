@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>المواد</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-right">
+    <a href="index.html">الرئيسية</a>
+    <a href="subjects.html">المواد</a>
+    <a href="profile.html">الملف الشخصي</a>
+    <a href="login.html">تسجيل الخروج</a>
+  </div>
+
+  <div class="nav-left">
+    <button id="themeToggle" class="theme-btn">🌙</button>
+    <span class="site-title">كلية تقنية المعلومات</span>
+    <img src="assets/logo.png" class="logo">
+  </div>
+</nav>
+
+<div class="container">
+  <h2 class="title">اختيار المواد</h2>
+
+<table class="subjects-table">
+  <thead>
+    <tr>
+      <th>اختيار</th>
+      <th>اسم المادة</th>
+      <th>موعد الفاينل</th>
+      <th>القروب</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><input type="checkbox" value="برمجة 1"></td>
+      <td>برمجة 1</td>
+      <td>20 / 1 / 2026</td>
+      <td>A</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" value="قواعد بيانات"></td>
+      <td>قواعد بيانات</td>
+      <td>25 / 1 / 2026</td>
+      <td>B</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" value="شبكات"></td>
+      <td>شبكات</td>
+      <td>30 / 1 / 2026</td>
+      <td>A</td>
+    </tr>
+  </tbody>
+</table>
+
+<button class="btn-primary" onclick="saveSubjects()">
+  تأكيد وتنزيل المواد
+</button>
+
+<script src="js/subjects.js"></script>
+
+<footer id="footer"></footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
